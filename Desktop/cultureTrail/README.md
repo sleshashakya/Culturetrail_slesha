@@ -1,45 +1,48 @@
-# CultureTrail – Discover the Cultures of Nepal
+# CultureTrail
 
-*One Nation. Many Cultures. Endless Stories.*
+CultureTrail is a website about the cultures of Nepal. 
+I made it for my web development class using HTML, CSS and JavaScript.
 
 ## Description
-CultureTrail is a cultural website about Nepal. Visitors can search and explore the cultures of Nepal's communities. Each culture has its own page with history, language, clothing, food, festivals, music, religion and a photo gallery.
+
+Nepal has many different communities, and each one has its own language, food, clothing and festivals. This website lets people search for a culture and read about it. Every culture has its own page with a photo gallery.
 
 ## Features
-- Search bar with live suggestions (also finds community names)
-- A–Z browsing and region filters (Himalayan, Hill, Terai)
-- Clear search button
-- Message shown when no matching culture is found
-- Separate page for every culture with a main photo and photo gallery
-- Full-screen photo viewer with captions
-- Favourite cultures and recently viewed cultures (saved using localStorage)
-- Previous and next culture buttons
-- Responsive design with a mobile menu
+
+- Search bar that shows suggestions while typing
+- Filter cultures by region (Himalayan, Hill, Terai)
+- A to Z buttons to browse by first letter
+- Clear button to reset the search
+- Message when no culture is found
+- Separate page for each culture with information and photos
+- Full-screen photo viewer
+- Save favourite cultures (kept in the browser)
+- Recently viewed cultures
+- Previous and next buttons on each culture page
+- Works on phones and computers
 
 ## Technologies Used
-- HTML5
-- CSS3
+
+- HTML
+- CSS
 - JavaScript
 
-## How to Run the Project
+## How to Run
+
 1. Download or clone this repository.
-2. Open the `culturetrail` folder.
-3. Double-click `index.html` to open it in a web browser. No installation is needed.
+2. Open the folder.
+3. Double-click `index.html` to open it in your browser.
 
-## Project Structure
-```
-culturetrail/
-├── index.html   (page structure)
-├── style.css    (colours and layout)
-├── script.js    (search, filters and page changing)
-├── data.js      (all culture information)
-├── README.md
-└── images/      (one folder for each culture)
-```
+No installation is needed.
 
-## Adding Photos
-Put photos in `images/<culture name>/` and name them `cover.jpg`, `1.jpg`, `2.jpg` and `3.jpg`.
-Example: `images/newar/cover.jpg`.
+## Files
+
+- `index.html` - the page
+- `style.css` - the design
+- `script.js` - search, filters and pages
+- `data.js` - the information about each culture
+- `images/` - photos, one folder for each culture
 
 ## Author
-Your Name – Web Development Project
+
+Slesha Shakya
