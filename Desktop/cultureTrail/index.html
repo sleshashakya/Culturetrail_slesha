@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CultureTrail – Discover the Cultures of Nepal</title>
+<meta name="description" content="A cultural encyclopedia of Nepal. Search and explore the cultures of Nepal's communities.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Hind:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav">
+  <a class="logo" href="#/home">Culture<b>Trail</b></a>
+  <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false">☰</button>
+  <nav id="menu">
+    <a href="#/section/explore">Explore</a>
+    <a href="#/section/regions">Regions</a>
+    <a href="#/section/gallery">Gallery</a>
+    <a href="#/section/about">About</a>
+  </nav>
+</header>
+
+<main>
+<!-- HOME -->
+<div id="home">
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Discover the Cultures of Nepal</h1>
+      <p>One Nation. Many Cultures. Endless Stories.</p>
+    </div>
+    <div class="search-box" id="explore">
+      <div class="search-field">
+        <input id="search" type="text" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="suggestions" aria-label="Search for a culture of Nepal" placeholder="Search for a culture of Nepal...">
+        <button id="clear" class="clear" type="button" aria-label="Clear search" hidden>&times;</button>
+        <ul id="suggestions" class="suggestions" role="listbox" hidden></ul>
+      </div>
+      <div class="chips" id="chips" role="group" aria-label="Filter by region"></div>
+      <div class="az" id="az" role="group" aria-label="Browse A to Z"></div>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <div id="recent" class="recent" hidden></div>
+    <p id="status" class="status" aria-live="polite"></p>
+    <div id="results" class="grid"></div>
+  </section>
+
+  <section class="wrap">
+    <h2>Featured cultures</h2>
+    <div id="featured" class="grid"></div>
+  </section>
+
+  <section class="band" id="regions">
+    <div class="wrap">
+      <h2>Explore by region</h2>
+      <div id="regionCards" class="grid3"></div>
+    </div>
+  </section>
+
+  <section class="wrap diversity">
+    <h2>One country, countless cultures</h2>
+    <p>Nepal is home to over 140 caste and ethnic groups who speak over 120 languages. Within a few hours' travel, the landscape shifts from tropical plains to snow peaks, and so do the languages, foods, clothes and beliefs.</p>
+    <div class="stats">
+      <div><b>140+</b><span>caste and ethnic groups</span></div>
+      <div><b>120+</b><span>languages</span></div>
+      <div><b>3</b><span>cultural regions</span></div>
+      <div><b id="countN">0</b><span>cultures in CultureTrail</span></div>
+    </div>
+  </section>
+
+  <section class="wrap" id="gallery">
+    <h2>Photo gallery</h2>
+    <div id="homeGallery" class="mosaic"></div>
+  </section>
+
+  <section class="band" id="about">
+    <div class="wrap narrow">
+      <h2>About CultureTrail</h2>
+      <p>CultureTrail is a cultural encyclopedia built to help people search, learn about and appreciate the communities of Nepal. Every culture has its own page with history, language, clothing, food, festivals, music, beliefs and photographs. This is a student project, and its photographs are the author's own.</p>
+    </div>
+  </section>
+</div>
+
+<!-- CULTURE PAGE -->
+<div id="detail" hidden></div>
+</main>
+
+<footer>
+  <p><b>CultureTrail</b> – Discover the Cultures of Nepal</p>
+  <p>Built with HTML, CSS and JavaScript. Photographs by the author.</p>
+</footer>
+
+<dialog id="lightbox" aria-label="Photo viewer">
+  <button class="lb-close" id="lbClose" aria-label="Close photo">&times;</button>
+  <button class="lb-nav lb-prev" id="lbPrev" aria-label="Previous photo">‹</button>
+  <figure><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption></figure>
+  <button class="lb-nav lb-next" id="lbNext" aria-label="Next photo">›</button>
+</dialog>
+<script src="data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
