@@ -9,17 +9,17 @@ Nepal has many different communities, and each one has its own language, food, c
 
 ## Features
 
-- Search bar that shows suggestions while typing
-- Filter cultures by region (Himalayan, Hill, Terai)
-- A to Z buttons to browse by first letter
-- Clear button to reset the search
-- Message when no culture is found
-- Separate page for each culture with information and photos
-- Full-screen photo viewer
-- Save favourite cultures (kept in the browser)
-- Recently viewed cultures
-- Previous and next buttons on each culture page
-- Works on phones and computers
+- Filter by region: Himalayan, Hill or Terai.
+- Click a letter (A to Z) to see cultures starting with it.
+- Clear the search with one click.
+- Shows a message if nothing matches your search.
+- Every culture has its own page with information and a photo gallery.
+- Click a photo to see it full screen.
+- Save your favourite cultures with the heart button. They stay saved in your browser.
+- See the cultures you looked at recently.
+- Use the previous and next buttons to move between culture pages.
+- Works on both phone and computer screens.
+
 
 ## Technologies Used
 
@@ -29,13 +29,9 @@ Nepal has many different communities, and each one has its own language, food, c
 
 ## How to Run
 
-1. Download or clone this repository.
-2. Open the folder.
-3. Double-click `index.html` to open it in your browser.
+Download this repository - Open the folder-Double - click `index.html` to open it in your browser.
 
-No installation is needed.
-
-## Files
+## Included files are:-
 
 - `index.html` - the page
 - `style.css` - the design
