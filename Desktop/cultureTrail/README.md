@@ -3,7 +3,7 @@
 CultureTrail is a website about the cultures of Nepal. 
 I made it for my web development class using HTML, CSS and JavaScript.
 
-## Description
+#s Description
 
 Nepal has many different communities, and each one has its own language, food, clothing and festivals. This website lets people search for a culture and read about it. Every culture has its own page with a photo gallery.
 
